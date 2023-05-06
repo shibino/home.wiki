@@ -1,5 +1,6 @@
 # VPC環境構築
  * 新規にAWS上にVPC環境を作成する構成は下図のように1VPC、2アベイラビリティゾーン、3サブネットの構成とする
+
 ![](https://github.com/shibino/home/blob/main/wiki/image/AWS_VPC.png)
 
  
